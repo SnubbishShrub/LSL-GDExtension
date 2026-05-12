@@ -1,0 +1,6 @@
+[submodule "externals/godot-cpp"]
+	path = externals/godot-cpp
+	url = https://github.com/godotengine/godot-cpp.git
+[submodule "externals/liblsl"]
+	path = externals/liblsl
+	url = https://github.com/sccn/liblsl

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://crj4vba017x1q"]
+
+[ext_resource type="Script" uid="uid://b1es22lyns54y" path="res://LSL_Tests/lsl_input.gd" id="1_333vh"]
+[ext_resource type="Script" uid="uid://dlrr8m4evyvs8" path="res://LSL_Tests/lsl_output.gd" id="2_hvyd6"]
+
+[node name="Node" type="Node"]
+
+[node name="LSLInput" type="LSLInput" parent="."]
+script = ExtResource("1_333vh")
+
+[node name="LSLOutput" type="LSLOutput" parent="."]
+type = "Test"
+script = ExtResource("2_hvyd6")
